@@ -1,5 +1,7 @@
 # New Vision — Full-Stack Web Application
 
+![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/React-UI-61DAFB?logo=react&logoColor=20232A) ![Inertia.js](https://img.shields.io/badge/Inertia.js-Adapter-9553E9) ![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white)
+
 New Vision is a full-stack web application built with Laravel, React, and Inertia.js. It brings multiple user-facing and administrative workflows into a single application, including social features, commerce-oriented functionality, and management interfaces.
 
 ## Project highlights
@@ -75,6 +77,17 @@ For a production asset bundle:
 
 ```bash
 npm run build
+```
+
+
+## Application architecture
+
+```mermaid
+flowchart LR
+    U[User] --> R[React pages]
+    R <--> I[Inertia.js]
+    I <--> L[Laravel application]
+    L --> DB[(Configured database)]
 ```
 
 ## Engineering focus
